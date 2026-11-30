@@ -53,11 +53,13 @@ const About = () => {
             WebkitTextFillColor: "transparent",
           }}
         >
-          I am particularly interested in visual interface design and frontend
-          development, especially working with React, HTML, CSS, and WordPress
-          block themes. I am highly motivated to deepen my knowledge of React
-          libraries, form validation, and the interaction between frontend and
-          backend systems.
+          I am particularly interested in frontend development and visual
+          interface design, with a strong focus on creating responsive,
+          accessible, and user-friendly interfaces. I enjoy combining technical
+          problem-solving with creativity and am motivated to deepen my
+          knowledge of modern frontend technologies, React libraries, form
+          validation, UI/UX design, and the integration between frontend and
+          backend systems, while continuing to explore full-stack development.
         </Typography>
 
         <Typography

@@ -652,16 +652,16 @@ const Home = () => {
 
   // Избираме по един проект от всеки тип
   const cvProject = data.find(
-    (project) => project.title === "CV" && project.featured
+    (project) => project.title === "CV" && project.featured,
   );
 
   const proudProject = data.find(
-    (project) => project.title === "Most proud project" && project.featured
+    (project) => project.title === "Most proud project" && project.featured,
   );
 
   // Третата карта – Education
   const educationProject = data.some(
-    (project) => project.type === "education" && project.featured
+    (project) => project.type === "education" && project.featured,
   )
     ? {
         id: "education-home",
@@ -759,9 +759,8 @@ const Home = () => {
               WebkitTextFillColor: "transparent",
             }}
           >
-            I am currently studying at a Business College, specializing in the
-            Vocational Qualification in Information and Communication
-            Technology.
+            I graduated from Business College Helsinki with a Vocational
+            Qualification in Information and Communication Technology.
           </Typography>
 
           <Typography
@@ -774,9 +773,9 @@ const Home = () => {
               WebkitTextFillColor: "transparent",
             }}
           >
-            The program is very practical compared to similar university
-            studies. The studies focus entirely on acquiring the key skills
-            essential for a software developer.
+            The program offered a highly practical approach compared to
+            traditional university studies, focusing on developing the essential
+            skills needed for a career in software development.
           </Typography>
 
           <Typography
@@ -789,10 +788,19 @@ const Home = () => {
               WebkitTextFillColor: "transparent",
             }}
           >
-            The main modules of the qualification are: Programming, Working as a
-            software developer, Implementing software using a software component
-            library. The course of the studies includes React.js, WordPress,
-            JavaScript, HTML, CSS, SQL basics and PHP.
+            The main modules of the qualification included Programming, Working
+            as a Software Developer, and Implementing Software Using a Software
+            Component Library. The studies covered React.js, Node.js, WordPress,
+            JavaScript, HTML, CSS, SQL fundamentals, PHP and the fundamentals of
+            software testing. Through instructor-guided practical exercises, I
+            also explored Docker, Supabase, Next.js, Stripe, Expo, and Google's
+            Gemini AI API, gaining an understanding of their structure and
+            integration. I also use Git and GitHub for version control and
+            project management, and have experience deploying projects with
+            Netlify and Vercel. During my internship at DevDesign, I worked on
+            the BistroHetki project using React, TypeScript, and Strapi, gaining
+            practical experience in developing a web application in a
+            professional development environment.
           </Typography>
 
           <Button

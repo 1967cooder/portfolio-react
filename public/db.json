@@ -73,7 +73,7 @@
       "featured": false
     },
     {
-      "id": 9,
+      "id": 1,
       "title": "Lomake",
       "description": "Lomake",
       "github": "https://github.com/1967cooder/harjoitukset/blob/main/Portfolio%20Silvana/lomake(task.png)%20copy/styles.css",
@@ -82,7 +82,7 @@
       "featured": false
     },
     {
-      "id": 10,
+      "id": 2,
       "title": "Pankkiautomaatti",
       "description": "Pankkiautomaatti",
       "github": "https://github.com/1967cooder/harjoitukset/tree/main/Portfolio%20Silvana/Pankkiauttomaatti%20copy",
@@ -91,7 +91,7 @@
       "featured": false
     },
     {
-      "id": 11,
+      "id": 3,
       "title": "Pannukakkusivu3",
       "description": "Pannukakkusivu3",
       "github": "https://github.com/1967cooder/harjoitukset/tree/main/Portfolio%20Silvana/Pannukakkusivu3%20copy",
@@ -100,7 +100,7 @@
       "featured": false
     },
     {
-      "id": 12,
+      "id": 4,
       "title": "Pikku_eläintarha",
       "description": "Pikku_eläintarha",
       "github": "https://github.com/1967cooder/harjoitukset/tree/main/Portfolio%20Silvana/pikku_el%C3%A4intarha_copy",
@@ -109,7 +109,7 @@
       "featured": false
     },
     {
-      "id": 13,
+      "id": 5,
       "title": "project-list-with-cart-main",
       "description": "project-list-with-cart-main",
       "github": "https://github.com/1967cooder/harjoitukset/tree/main/Portfolio%20Silvana/product-list-with-cart-main%20copy",
@@ -118,7 +118,7 @@
       "featured": false
     },
     {
-      "id": 14,
+      "id": 6,
       "title": "Pikku_eläintarha1",
       "description": "Pikku_eläintarha1",
       "github": "https://github.com/1967cooder/harjoitukset/blob/main/Portfolio%20Silvana/pikku_el%C3%A4intarha_copy/js/script1.js",
@@ -127,16 +127,7 @@
       "featured": false
     },
     {
-      "id": 15,
-      "title": "",
-      "description": "",
-      "github": "",
-      "demo": "",
-      "category": "",
-      "featured": false
-    },
-    {
-      "id": 16,
+      "id": 1,
       "title": "Only AI",
       "description": "Hands_free_Paavo",
       "github": "https://github.com/1967cooder/harjoitukset/tree/main/Portfolio%20Silvana/hands_free_paavo",
@@ -145,7 +136,7 @@
       "featured": false
     },
     {
-      "id": 17,
+      "id": 1,
       "title": "Prototype",
       "description": "Cafe Cotton Blossom",
       "github": "",
@@ -154,7 +145,7 @@
       "featured": false
     },
     {
-      "id": 18,
+      "id": 2,
       "title": "Style Guide",
       "description": "Cafe Cotton Blossom",
       "github": "",
@@ -163,7 +154,7 @@
       "featured": false
     },
     {
-      "id": 19,
+      "id": 3,
       "title": "Wilma Project",
       "description": "Wilma Project",
       "github": "",
@@ -172,7 +163,7 @@
       "featured": false
     },
     {
-      "id": 20,
+      "id": 4,
       "title": "Mood Board",
       "description": "Mood Board",
       "github": "",
@@ -181,7 +172,7 @@
       "featured": false
     },
     {
-      "id": 21,
+      "id": 5,
       "title": "Wirefrime",
       "description": "Work in Finland",
       "github": "",
@@ -190,7 +181,7 @@
       "featured": false
     },
     {
-      "id": 22,
+      "id": 6,
       "title": "White space exercise",
       "description": "White space exercise",
       "github": "",
@@ -199,7 +190,7 @@
       "featured": false
     },
     {
-      "id": 23,
+      "id": 7,
       "title": "Proportion exercise",
       "description": "Proportion exercise",
       "github": "",
@@ -208,7 +199,7 @@
       "featured": false
     },
     {
-      "id": 24,
+      "id": 8,
       "title": "Balance exercise",
       "description": "Balance exercise",
       "github": "",
@@ -217,7 +208,7 @@
       "featured": false
     },
     {
-      "id": 25,
+      "id": 1,
       "title": "Portfolio-React",
       "description": "Portfolio-React",
       "github": "https://github.com/1967cooder/portfolio-react",
@@ -226,7 +217,7 @@
       "featured": false
     },
     {
-      "id": 26,
+      "id": 2,
       "title": "hrApp",
       "description": "Application for HR management",
       "github": "https://github.com/1967cooder/hrApp/tree/Step7",
@@ -235,7 +226,7 @@
       "featured": false
     },
     {
-      "id": 27,
+      "id": 3,
       "title": "demo-basics",
       "description": "Team members management",
       "github": "https://github.com/1967cooder/demo-basics/tree/week9",
@@ -244,7 +235,7 @@
       "featured": false
     },
     {
-      "id": 28,
+      "id": 4,
       "title": "stockflow",
       "description": "Inventory management platform.",
       "github": "https://github.com/1967cooder/stockflow",
@@ -253,7 +244,7 @@
       "featured": false
     },
     {
-      "id": 29,
+      "id": 5,
       "title": "nextjs-example",
       "description": "Next.js demo",
       "github": "https://github.com/1967cooder/nextjs-example",
@@ -262,7 +253,7 @@
       "featured": false
     },
     {
-      "id": 30,
+      "id": 6,
       "title": "wpk25-mobile-app",
       "description": "Mobile app with React Native and Expo",
       "github": "https://github.com/1967cooder/wpk25-mobile-app",
@@ -271,7 +262,7 @@
       "featured": false
     },
     {
-      "id": 31,
+      "id": 1,
       "title": "ABCs of media",
       "description": "ABCs of media",
       "github": "https://github.com/1967cooder/ABCs-of-media",
@@ -280,7 +271,7 @@
       "featured": false
     },
     {
-      "id": 32,
+      "id": 2,
       "title": "Kide",
       "description": "Kide-WordPress with React",
       "github": "https://github.com/1967cooder/kide",
@@ -289,7 +280,7 @@
       "featured": false
     },
     {
-      "id": 33,
+      "id": 3,
       "title": "Kide-hero-block with grid",
       "description": "Custom made plugin with react",
       "github": "https://github.com/1967cooder/Kide-hero-block",
@@ -298,7 +289,7 @@
       "featured": false
     },
     {
-      "id": 34,
+      "id": 4,
       "title": "Kide-hero-block with background",
       "description": "Custom made plugin with react",
       "github": "https://github.com/1967cooder/Kide-hero-block-2",
@@ -307,16 +298,15 @@
       "featured": false
     },
     {
-      "id": 35,
+      "id": 1,
       "title": "CV",
       "description": "CV",
       "github": "",
       "demo": "https://portfoliosilvana.netlify.app/Documents/cv-english-silvana.pdf",
       "featured": true
     },
-
     {
-      "id": 36,
+      "id": 2,
       "title": "Most proud project",
       "description": "Most proud project",
       "github": "",
@@ -324,7 +314,7 @@
       "featured": true
     },
     {
-      "id": 37,
+      "id": 3,
       "title": "Education",
       "description": "education",
       "type": "",
@@ -332,9 +322,8 @@
       "demo": "",
       "featured": true
     },
-
     {
-      "id": 38,
+      "id": 1,
       "title": "Education",
       "description": "HTTP Essential Training",
       "type": "education",
@@ -344,7 +333,7 @@
       "featured": true
     },
     {
-      "id": 39,
+      "id": 2,
       "title": "Education",
       "description": "React Essential Training",
       "type": "education",
@@ -354,7 +343,7 @@
       "featured": true
     },
     {
-      "id": 40,
+      "id": 3,
       "title": "Education",
       "description": "React Practice for Beginners: Build and Modify Basic Components",
       "type": "education",
@@ -364,7 +353,7 @@
       "featured": true
     },
     {
-      "id": 41,
+      "id": 4,
       "title": "Education",
       "description": "WordPress Essential Training",
       "type": "education",
@@ -374,7 +363,7 @@
       "featured": true
     },
     {
-      "id": 42,
+      "id": 5,
       "title": "Education",
       "description": "Introducion to WordPress Block Themes",
       "type": "education",

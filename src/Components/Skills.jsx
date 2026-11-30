@@ -3,10 +3,11 @@ import React from "react";
 import { Box, Typography } from "@mui/material";
 
 // Списък с умения + логота
+
 const skills = [
   {
     name: "React",
-    logo: "/logos/React (1).svg", // сложи картинката в /public/logos/
+    logo: "/logos/React (1).svg",
   },
   {
     name: "JavaScript",
@@ -26,11 +27,19 @@ const skills = [
   },
   {
     name: "Git",
-    logo: "/logos/github-icon-logo-png_seeklogo-503247.png",
+    logo: "/logos/git.svg",
+  },
+  {
+    name: "GitHub",
+    logo: "/logos/github.svg",
   },
   {
     name: "SQL",
     logo: "/logos/sql-database.svg",
+  },
+  {
+    name: "MariaDB",
+    logo: "/logos/mariadb.svg",
   },
   {
     name: "Docker",
@@ -49,7 +58,7 @@ const skills = [
     logo: "/logos/figma.svg",
   },
   {
-    name: "Nextjs",
+    name: "Next.js",
     logo: "/logos/nextjs.png",
   },
   {
@@ -72,6 +81,23 @@ const skills = [
     name: "Strapi",
     logo: "/logos/strapi-icon-logo.png",
   },
+  {
+    name: "VS Code",
+    logo: "/logos/vscode.svg",
+  },
+  {
+    name: "Claude Code",
+    logo: "/logos/claude-code.svg",
+  },
+  {
+    name: "GitHub Copilot",
+    logo: "/logos/github-copilot.svg",
+  },
+  {
+    name: "ChatGPT",
+    logo: "/logos/chatgpt.png",
+  },
+  { name: "TypeScript", logo: "/logos/typescript.svg" },
 ];
 
 const Skills = () => {
