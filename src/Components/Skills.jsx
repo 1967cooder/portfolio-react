@@ -98,6 +98,10 @@ const skills = [
     logo: "/logos/chatgpt.png",
   },
   { name: "TypeScript", logo: "/logos/typescript.svg" },
+
+  { name: "Redux Toolkit", logo: "/logos/redux.svg" },
+
+  { name: "Redux DevTools", logo: "/logos/redux-devtools.png" },
 ];
 
 const Skills = () => {

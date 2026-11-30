@@ -794,13 +794,14 @@ const Home = () => {
             JavaScript, HTML, CSS, SQL fundamentals, PHP and the fundamentals of
             software testing. Through instructor-guided practical exercises, I
             also explored Docker, Supabase, Next.js, Stripe, Expo, and Google's
-            Gemini AI API, gaining an understanding of their structure and
-            integration. I also use Git and GitHub for version control and
-            project management, and have experience deploying projects with
-            Netlify and Vercel. During my internship at DevDesign, I worked on
-            the BistroHetki project using React, TypeScript, and Strapi, gaining
-            practical experience in developing a web application in a
-            professional development environment.
+            Gemini AI API, Redux Toolkit and Redux DevTools, gaining an
+            understanding of their structure and integration. I also use Git and
+            GitHub for version control and project management, and have
+            experience deploying projects with Netlify and Vercel. During my
+            internship at DevDesign, I worked on the BistroHetki project using
+            React, TypeScript, and Strapi, gaining practical experience in
+            developing a web application in a professional development
+            environment.
           </Typography>
 
           <Button
