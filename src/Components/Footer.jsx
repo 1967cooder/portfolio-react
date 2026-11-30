@@ -17,10 +17,18 @@ const Footer = () => {
         }}
       >
         <Typography variant="body1" sx={{ flexGrow: 1, fontSize: "1rem" }}>
-          {/* © 2025 hrApp. All rights reserved. */}© Copirihgts
-          <a href="#" style={{ color: "#00ffea", textDecoration: "none" }}>
-            Silvana Lindholm
-          </a>
+          {/* © 2025 hrApp. All rights reserved. */}© {new Date().getFullYear()}{" "}
+          <a
+            href="#"
+            style={{
+              color: "#00ffea",
+              textDecoration: "none",
+              marginLeft: "6px",
+            }}
+          >
+            Silvana Lindholm.
+          </a>{" "}
+          All rights reserved.
         </Typography>
       </Box>
     </footer>
