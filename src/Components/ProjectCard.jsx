@@ -295,10 +295,21 @@ const ProjectCard = ({
 }) => {
   const navigate = useNavigate();
 
+  // const handleDemoClick = () => {
+  //   if (!demo) return;
+  //   if (demo.startsWith("/")) navigate(demo);
+  //   else window.open(demo, "_blank", "noopener,noreferrer");
+  // };
   const handleDemoClick = () => {
     if (!demo) return;
-    if (demo.startsWith("/")) navigate(demo);
-    else window.open(demo, "_blank", "noopener,noreferrer");
+
+    if (demo.endsWith(".pdf")) {
+      window.open(demo, "_blank", "noopener,noreferrer");
+    } else if (demo.startsWith("/")) {
+      navigate(demo);
+    } else {
+      window.open(demo, "_blank", "noopener,noreferrer");
+    }
   };
 
   return (
