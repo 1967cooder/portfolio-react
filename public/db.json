@@ -237,9 +237,9 @@
     {
       "id": 4,
       "title": "stockflow",
-      "description": "Inventory management platform.",
+      "description": "Inventory management platform with AI-powered features.",
       "github": "https://github.com/1967cooder/stockflow",
-      "demo": "https://github.com/1967cooder/stockflow",
+      "demo": "https://stockflowsilvana.netlify.app/",
       "category": "React",
       "featured": false
     },
