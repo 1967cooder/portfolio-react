@@ -248,7 +248,7 @@
       "title": "nextjs-example",
       "description": "Next.js demo",
       "github": "https://github.com/1967cooder/nextjs-example",
-      "demo": "https://nextjs-example-peach.vercel.app/products",
+      "demo": "https://nextjs-example-peach.vercel.app",
       "category": "React",
       "featured": false
     },
