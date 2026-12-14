@@ -371,6 +371,16 @@
       "demo": "https://www.linkedin.com/learning/certificates/8ce323a5a3fd579252653af7350c753091b2406f883edd4346e433875c057aed?u=99655914",
       "certificatePdf": null,
       "featured": true
+    },
+    {
+      "id": 6,
+      "title": "Education",
+      "description": "Learning Next.js",
+      "type": "education",
+      "github": "",
+      "demo": "https://www.linkedin.com/learning/certificates/790c784c2d2a0a97d1f6b4d2e8a258dc3f2862d13e20a61eabce4e35f31c4fbc?u=99655914",
+      "certificatePdf": null,
+      "featured": true
     }
   ]
 }
