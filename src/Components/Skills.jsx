@@ -117,6 +117,10 @@ const skills = [
     name: "Render",
     logo: "/logos/Render-Logo.svg",
   },
+  {
+    name: "Stripe",
+    logo: "/logos/stripe-logo.png",
+  },
 ];
 
 const Skills = () => {
