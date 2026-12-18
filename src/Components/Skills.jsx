@@ -113,6 +113,10 @@ const skills = [
     name: "Atlassian Jira",
     logo: "/logos/Jira-Logo.svg",
   },
+  {
+    name: "Render",
+    logo: "/logos/Render-Logo.svg",
+  },
 ];
 
 const Skills = () => {
